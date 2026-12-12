@@ -1,0 +1,392 @@
+{
+ "maj": "2026-12-11T20:41Z",
+ "source": "Nature — https://www.nature.com/nature/articles?type=article",
+ "themes": [
+  {
+   "id": "climat",
+   "nom": "Climat"
+  }
+ ],
+ "articles": [
+  {
+   "doi": "10.1038/s41586-026-11361-2",
+   "url": "https://www.nature.com/articles/s41586-026-11361-2",
+   "titre_en": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+   "date": "2026-12-09",
+   "auteurs": [
+    "Eduardo Alastrué de Asenjo",
+    "Felix Schaumann"
+   ],
+   "resume_nature": "End-of-century Atlantic Meridional Overturning Circulation weakening is unlikely to cool most European regions below preindustrial temperatures, although Ireland and Britain could experience net cooling under medium weakening.",
+   "vignette": "https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11361-2/MediaObjects/41586_2026_11361_Fig1_HTML.png",
+   "themes": [
+    "climat"
+   ],
+   "acces": "libre",
+   "licence": "CC BY 4.0",
+   "sujets": [
+    "Climate-change impacts",
+    "Climate and Earth system modelling",
+    "Projection and prediction"
+   ],
+   "titre_fr": "L'affaiblissement de l'AMOC est peu susceptible de refroidir de grandes parties de l'Europe dans un climat de réchauffement",
+   "en_une_phrase": "Fin du siècle Atlantique Meridional Renversement L'affaiblissement de la circulation est peu susceptible de refroidir la plupart des régions européennes sous les températures préindustrielles, bien que l'Irlande et la Grande-Bretagne pourraient connaître un refroidissement net sous un affaiblissement moyen.",
+   "resume": "L'Atlantic Meridional Overturning Circulation (AMOC) régule le transport de chaleur de la Terre et devrait s'affaiblir dans un climat de réchauffement. Un impact largement discuté de l'affaiblissement AMOC est le refroidissement européen. Toutefois, les recherches existantes fournissent peu de données probantes sur l'effet combiné de la température du refroidissement induit par l'AMOC et du réchauffement climatique en Europe. Nous montrons ici que l'affaiblissement de l'AMOC à la fin du siècle est peu susceptible de refroidir la plupart des régions européennes sous les températures préindustrielles. Grâce à 72 nouvelles simulations de systèmes terrestres monomodèles avec hissage en eau douce aux côtés de différents forçages anthropiques, nous trouvons un effet remarquablement linéaire et indépendant des scénarios de l'affaiblissement supplémentaire de l'AMOC sur les températures européennes. Cela nous permet de déduire l'ampleur de l'affaiblissement de l'AMOC à la fin du siècle qui refroidirait une région européenne donnée sous différents niveaux de réchauffement climatique. De grandes parties de l'Europe n'ont pu se refroidir qu'en dessous des températures préindustrielles dans des scénarios à faibles émissions et avec un affaiblissement élevé de l'AMOC, au-delà des grandeurs projetées par les modèles CMIP6 (modèle mixte de comparaison de la phase 6). L'Irlande et la Grande-Bretagne pourraient toutefois faire face à un refroidissement net déjà à un affaiblissement moyen de l'AMOC (35 à 50 %). Une extension multimodèles indique que les amplitudes de l'affaiblissement de l'AMOC conduisant à un refroidissement net régional présentent un accord intermodèle plus fort que les différences dans les sensibilités de refroidissement de l'AMOC suggèrent, ouvrant la voie à une discussion plus ciblée des impacts concrets d'un scénario donné d'affaiblissement de l'AMOC.",
+   "chiffres_cles": [],
+   "schema": [],
+   "modele": "Argos Translate (traduction automatique)",
+   "figure": {
+    "numero": 1,
+    "titre": "Fig. 1: AMOC and European temperature time series of freshwater hosing scenarios and regression results.",
+    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11361-2/MediaObjects/41586_2026_11361_Fig1_HTML.png",
+    "img_grande": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11361-2/MediaObjects/41586_2026_11361_Fig1_HTML.png",
+    "lien": "https://www.nature.com/articles/s41586-026-11361-2/figures/1",
+    "legende_fr": "AMOC et les séries chronologiques de températures européennes des scénarios de hissage en eau douce et des résultats de régression.",
+    "credit": "Fig. 1 · Alastrué de Asenjo et al., Nature (2026) · CC BY 4.0"
+   },
+   "fiche": true,
+   "mode": "traduction"
+  },
+  {
+   "doi": "10.1038/s41586-026-11359-w",
+   "url": "https://www.nature.com/articles/s41586-026-11359-w",
+   "titre_en": "Stable microbial states in an unstable Arctic landscape",
+   "date": "2026-12-02",
+   "auteurs": [
+    "Dylan R. Cronin",
+    "Hannah Holland-Moritz",
+    "Derek A. Smith",
+    "Samuel T. N. Aroney",
+    "Suzanne B. Hodgkins",
+    "Mikayla Borton",
+    "Yueh-Fen Li",
+    "Ahmed Zayed",
+    "Kieran Healy",
+    "Andreas Persson",
+    "Malak M. Tfaily",
+    "Patrick Crill",
+    "Carmody K. McCalley",
+    "Kelly Wrighton",
+    "Ruth K. Varner",
+    "Gene W. Tyson",
+    "Ben J. Woodcroft",
+    "Sarah C. Bagby",
+    "Jessica Gilman Ernakovich",
+    "Virginia I. Rich"
+   ],
+   "resume_nature": "Seven years of multi-omics analysis across thawing permafrost peatland habitats revealed strong microbiome stability under warming, maintained by dispersal and functional redundancy, highlighting habitat transitions as key future research priorities.",
+   "vignette": "https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11359-w/MediaObjects/41586_2026_11359_Fig1_HTML.png",
+   "themes": [
+    "climat"
+   ],
+   "acces": "libre",
+   "licence": "CC BY-NC-ND 4.0",
+   "sujets": [
+    "Soil microbiology",
+    "Microbial ecology"
+   ],
+   "titre_fr": "Des états microbiens stables dans un paysage arctique instable",
+   "en_une_phrase": "Sur sept ans, le microbiome d'une tourbière arctique en dégel reste stable malgré le réchauffement, grâce à la dispersion et à la redondance fonctionnelle.",
+   "resume": "Les microbes du sol jouent un rôle clé dans le devenir du carbone des tourbières arctiques, qui se réchauffent environ quatre fois plus vite que la moyenne mondiale. Les auteurs ont voulu savoir si ces communautés changent avec le réchauffement du pergélisol. Ils ont suivi pendant sept ans (2011–2017) trois habitats de la tourbière de Stordalen, en Suède, à l'aide de données métagénomiques et métatranscriptomiques. Dans 92 % des habitats et profondeurs, la composition et les fonctions microbiennes n'ont pas significativement changé avec le temps. Cette stabilité semble liée à la dispersion propre à chaque habitat et à la présence de nombreux microbes généralistes du carbone, qui peuvent se substituer les uns aux autres. Les auteurs soulignent que l'étude porte sur une période et un site précis, et proposent que la recherche se concentre désormais sur les transitions entre habitats.",
+   "chiffres_cles": [
+    {
+     "valeur": "0,7 °C/an",
+     "sens": "réchauffement du sol pendant la saison de croissance"
+    },
+    {
+     "valeur": "92 %",
+     "sens": "habitats et profondeurs sans changement temporel significatif"
+    },
+    {
+     "valeur": "8 sur 1 806",
+     "sens": "espèces microbiennes corrélées significativement au temps"
+    }
+   ],
+   "schema": [
+    {
+     "etape": "Question",
+     "texte": "Le microbiome du sol change-t-il avec le réchauffement du pergélisol arctique ?"
+    },
+    {
+     "etape": "Méthode",
+     "texte": "Sept ans de suivi (2011–2017) dans trois habitats de la tourbière de Stordalen, Suède."
+    },
+    {
+     "etape": "Résultat",
+     "texte": "Composition et fonctions microbiennes stables dans 92 % des habitats et profondeurs."
+    },
+    {
+     "etape": "Conséquence",
+     "texte": "Stabilité portée par la dispersion, la redondance fonctionnelle et les généralistes du carbone."
+    }
+   ],
+   "modele": "claude-haiku-5-5",
+   "figure": {
+    "numero": 1,
+    "titre": "Fig. 1: Stordalen Mire microbiomes resist temporal change.",
+    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11359-w/MediaObjects/41586_2026_11359_Fig1_HTML.png",
+    "img_grande": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11359-w/MediaObjects/41586_2026_11359_Fig1_HTML.png",
+    "lien": "https://www.nature.com/articles/s41586-026-11359-w/figures/1",
+    "legende_fr": "Le panneau a montre la hausse significative de la température du sol au fil du temps dans les trois habitats (palsas, bogs et fens). Les autres panneaux, qui décrivent la composition microbienne, montrent qu'elle reste globalement stable malgré ce réchauffement.",
+    "credit": "Fig. 1 · Cronin et al., Nature (2026) · CC BY-NC-ND 4.0"
+   },
+   "fiche": true,
+   "mode": "ia"
+  },
+  {
+   "doi": "10.1038/s41586-026-11354-1",
+   "url": "https://www.nature.com/articles/s41586-026-11354-1",
+   "titre_en": "Disturbances and climate drive tree elevational shifts",
+   "date": "2026-11-25",
+   "auteurs": [
+    "Jianmin Wang",
+    "Jonathan A. Knott",
+    "Grant M. Domke",
+    "Brady S. Hardiman",
+    "Brian F. Walters",
+    "Songlin Fei"
+   ],
+   "resume_nature": "Climate change and natural disturbances are key drivers of tree abundance dynamics: warming tends to shift tree abundance upslope whereas major disturbances, such as wildfires and insect outbreaks, tend to shift it downslope, creating opposing pressures on tree species’ elevational redistribution.",
+   "vignette": "https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11354-1/MediaObjects/41586_2026_11354_Fig1_HTML.png",
+   "themes": [
+    "climat"
+   ],
+   "acces": "libre",
+   "licence": "CC BY 4.0",
+   "sujets": [
+    "Forest ecology",
+    "Climate-change ecology",
+    "Population dynamics"
+   ],
+   "titre_fr": "Perturbations et climat orientent les déplacements altitudinaux des arbres",
+   "en_une_phrase": "Le réchauffement pousse les arbres vers le haut, tandis que feux, insectes et maladies les font descendre, avec des effets asymétriques selon l'altitude.",
+   "resume": "Le réchauffement climatique et les perturbations naturelles remodèlent les forêts, mais leurs effets combinés sur la répartition altitudinale des espèces sont mal connus. Les auteurs ont analysé des mesures répétées de 44 368 placettes d'inventaire forestier de l'ouest des États-Unis, entre 1999 et 2025, avec un intervalle moyen de 10 ans entre deux mesures. Le réchauffement augmente l'abondance des jeunes arbres (gaules), tandis que la sécheresse et les perturbations récentes (feux, insectes, maladies) la réduisent, surtout chez les arbres adultes. Les feux anciens favorisent au contraire les jeunes arbres, davantage chez les angiospermes que chez les gymnospermes. Les parties hautes des aires de répartition subissent plus de réchauffement, de sécheresse et de perturbations, ce qui est associé à des déplacements vers le bas plus marqués du centre de surface terrière, reflet probable des effets sur les gros arbres. L'étude reste observationnelle : elle établit des associations, sans démontrer de causalité directe.",
+   "chiffres_cles": [
+    {
+     "valeur": "44 368",
+     "sens": "placettes d'inventaire forestier analysées, mesurées deux fois"
+    },
+    {
+     "valeur": "0,7 °C",
+     "sens": "hausse moyenne de la température annuelle entre 1983-2002 et 2003-2022"
+    },
+    {
+     "valeur": "42 sur 212",
+     "sens": "combinaisons espèce-écosection s'étant décalées significativement vers le bas"
+    }
+   ],
+   "schema": [
+    {
+     "etape": "Question",
+     "texte": "Comment climat et perturbations déplacent-ils les arbres en altitude dans l'ouest américain ?"
+    },
+    {
+     "etape": "Méthode",
+     "texte": "Mesures répétées de 44 368 placettes d'inventaire forestier, modélisées statistiquement par espèce et écosection."
+    },
+    {
+     "etape": "Résultat",
+     "texte": "Réchauffement favorise les jeunes arbres ; sécheresse et feux récents les réduisent, surtout les adultes."
+    },
+    {
+     "etape": "Résultat",
+     "texte": "Les parties hautes des aires subissent davantage de réchauffement, sécheresse et perturbations."
+    },
+    {
+     "etape": "Conséquence",
+     "texte": "Les gros arbres descendent en altitude, avec des décalages contrastés selon les espèces."
+    }
+   ],
+   "modele": "claude-haiku-5-5",
+   "figure": {
+    "numero": 2,
+    "titre": "Fig. 2: Effects of climate change and disturbance on changes in stem abundance (key predictors shown).",
+    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11354-1/MediaObjects/41586_2026_11354_Fig2_HTML.png",
+    "img_grande": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11354-1/MediaObjects/41586_2026_11354_Fig2_HTML.png",
+    "lien": "https://www.nature.com/articles/s41586-026-11354-1/figures/2",
+    "legende_fr": "Ce graphique montre l'effet de chaque facteur (climat, sécheresse, feux, insectes, maladies) sur le changement d'abondance en tiges, exprimé en pourcentage pour un écart-type d'augmentation du facteur. Il présente séparément tous les arbres, les jeunes arbres et les adultes : un point situé à droite de zéro indique une hausse, à gauche une baisse.",
+    "credit": "Fig. 2 · Wang et al., Nature (2026) · CC BY 4.0"
+   },
+   "fiche": true,
+   "mode": "ia"
+  },
+  {
+   "doi": "10.1038/s41586-026-11339-0",
+   "url": "https://www.nature.com/articles/s41586-026-11339-0",
+   "titre_en": "An enduring climatic burden from past peatland drainage",
+   "date": "2026-11-25",
+   "auteurs": [
+    "Jevan B. Yu",
+    "Etienne Fluet-Chouinard",
+    "César Terrer"
+   ],
+   "resume_nature": "Reconstruction of radiative forcing resulting from worldwide peatland drainage over the past two centuries reveals a persistent net warming effect caused by the dominant forcing of drainage-induced CO 2 emissions over that of avoided CH 4 emissions.",
+   "vignette": "https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11339-0/MediaObjects/41586_2026_11339_Fig1_HTML.png",
+   "themes": [
+    "climat"
+   ],
+   "acces": "payant"
+  },
+  {
+   "doi": "10.1038/s41586-026-11265-1",
+   "url": "https://www.nature.com/articles/s41586-026-11265-1",
+   "titre_en": "Severe drought and warming increase the extinction risk of cacti",
+   "date": "2026-11-11",
+   "auteurs": [
+    "Michiel D. Pillet",
+    "Brian S. Maitner",
+    "Brian J. Enquist"
+   ],
+   "resume_nature": "Severe drought and warming will substantially increase the loss of suitable climatic area for cactus species.",
+   "vignette": "https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11265-1/MediaObjects/41586_2026_11265_Fig1_HTML.png",
+   "themes": [
+    "climat"
+   ],
+   "acces": "payant"
+  }
+ ],
+ "vus": {
+  "10.1038/s41586-026-11391-w": "2026-11-11",
+  "10.1038/s41586-026-11204-0": "2026-11-11",
+  "10.1038/s41586-026-11232-w": "2026-11-11",
+  "10.1038/s41586-026-11237-5": "2026-11-11",
+  "10.1038/s41586-026-11256-2": "2026-11-11",
+  "10.1038/s41586-026-11324-7": "2026-11-11",
+  "10.1038/s41586-026-11282-0": "2026-11-11",
+  "10.1038/s41586-026-11308-7": "2026-11-11",
+  "10.1038/s41586-026-11230-y": "2026-11-11",
+  "10.1038/s41586-026-11259-z": "2026-11-11",
+  "10.1038/s41586-026-11278-w": "2026-11-11",
+  "10.1038/s41586-026-11280-2": "2026-11-11",
+  "10.1038/s41586-026-11285-x": "2026-11-11",
+  "10.1038/s41586-026-11240-w": "2026-11-11",
+  "10.1038/s41586-026-11264-2": "2026-11-11",
+  "10.1038/s41586-026-11269-x": "2026-11-11",
+  "10.1038/s41586-026-11191-2": "2026-11-11",
+  "10.1038/s41586-026-11276-y": "2026-11-11",
+  "10.1038/s41586-026-11262-4": "2026-11-11",
+  "10.1038/s41586-026-11258-0": "2026-11-11",
+  "10.1038/s41586-026-11265-1": "2026-11-11",
+  "10.1038/s41586-026-11272-2": "2026-11-11",
+  "10.1038/s41586-026-11241-9": "2026-11-11",
+  "10.1038/s41586-026-11249-1": "2026-11-11",
+  "10.1038/s41586-026-11277-x": "2026-11-11",
+  "10.1038/s41586-026-11399-2": "2026-11-16",
+  "10.1038/s41586-026-11427-1": "2026-11-18",
+  "10.1038/s41586-026-11284-y": "2026-11-18",
+  "10.1038/s41586-026-11289-7": "2026-11-18",
+  "10.1038/s41586-026-11268-y": "2026-11-18",
+  "10.1038/s41586-026-11251-7": "2026-11-18",
+  "10.1038/s41586-026-11270-4": "2026-11-18",
+  "10.1038/s41586-026-11247-3": "2026-11-18",
+  "10.1038/s41586-026-11294-w": "2026-11-18",
+  "10.1038/s41586-026-11299-5": "2026-11-18",
+  "10.1038/s41586-026-11235-7": "2026-11-18",
+  "10.1038/s41586-026-11254-4": "2026-11-18",
+  "10.1038/s41586-026-11155-6": "2026-11-18",
+  "10.1038/s41586-026-11322-9": "2026-11-18",
+  "10.1038/s41586-026-11221-z": "2026-11-18",
+  "10.1038/s41586-026-11325-6": "2026-11-18",
+  "10.1038/s41586-026-11292-y": "2026-11-18",
+  "10.1038/s41586-026-11297-7": "2026-11-18",
+  "10.1038/s41586-026-11332-7": "2026-11-18",
+  "10.1038/s41586-026-11271-3": "2026-11-18",
+  "10.1038/s41586-026-11283-z": "2026-11-18",
+  "10.1038/s41586-026-11295-9": "2026-11-18",
+  "10.1038/s41586-026-11330-9": "2026-11-18",
+  "10.1038/s41586-026-11300-1": "2026-11-18",
+  "10.1038/s41586-026-11298-6": "2026-11-18",
+  "10.1038/s41586-026-11333-6": "2026-11-18",
+  "10.1038/s41586-026-11305-w": "2026-11-18",
+  "10.1038/s41586-026-11445-z": "2026-11-19",
+  "10.1038/s41586-026-11449-9": "2026-11-23",
+  "10.1038/s41586-026-11448-w": "2026-11-23",
+  "10.1038/s41586-026-11458-8": "2026-11-23",
+  "10.1038/s41586-026-11465-9": "2026-11-25",
+  "10.1038/s41586-026-11339-0": "2026-11-25",
+  "10.1038/s41586-026-11275-z": "2026-11-25",
+  "10.1038/s41586-026-11301-0": "2026-11-25",
+  "10.1038/s41586-026-11315-8": "2026-11-25",
+  "10.1038/s41586-026-11353-2": "2026-11-25",
+  "10.1038/s41586-026-11287-9": "2026-11-25",
+  "10.1038/s41586-026-11341-6": "2026-11-25",
+  "10.1038/s41586-026-11313-w": "2026-11-25",
+  "10.1038/s41586-026-11318-5": "2026-11-25",
+  "10.1038/s41586-026-11304-x": "2026-11-25",
+  "10.1038/s41586-026-11309-6": "2026-11-25",
+  "10.1038/s41586-026-11311-y": "2026-11-25",
+  "10.1038/s41586-026-11196-x": "2026-11-25",
+  "10.1038/s41586-026-11151-w": "2026-11-25",
+  "10.1038/s41586-026-11354-1": "2026-11-25",
+  "10.1038/s41586-026-11288-8": "2026-11-25",
+  "10.1038/s41586-026-11338-1": "2026-11-25",
+  "10.1038/s41586-026-11326-5": "2026-11-25",
+  "10.1038/s41586-026-11345-2": "2026-11-25",
+  "10.1038/s41586-026-11279-9": "2026-11-25",
+  "10.1038/s41586-026-11486-4": "2026-12-01",
+  "10.1038/s41586-026-11392-9": "2026-12-02",
+  "10.1038/s41586-026-11355-0": "2026-12-02",
+  "10.1038/s41586-026-11343-4": "2026-12-02",
+  "10.1038/s41586-026-11291-z": "2026-12-02",
+  "10.1038/s41586-026-11346-1": "2026-12-02",
+  "10.1038/s41586-026-11379-6": "2026-12-02",
+  "10.1038/s41586-026-11310-z": "2026-12-02",
+  "10.1038/s41586-026-11334-5": "2026-12-02",
+  "10.1038/s41586-026-11193-0": "2026-12-02",
+  "10.1038/s41586-026-11358-x": "2026-12-02",
+  "10.1038/s41586-026-11360-3": "2026-12-02",
+  "10.1038/s41586-026-11393-8": "2026-12-02",
+  "10.1038/s41586-026-11365-y": "2026-12-02",
+  "10.1038/s41586-026-11363-0": "2026-12-02",
+  "10.1038/s41586-026-11370-1": "2026-12-02",
+  "10.1038/s41586-026-11356-z": "2026-12-02",
+  "10.1038/s41586-026-11347-0": "2026-12-02",
+  "10.1038/s41586-026-11316-7": "2026-12-02",
+  "10.1038/s41586-026-11323-8": "2026-12-02",
+  "10.1038/s41586-026-11359-w": "2026-12-02",
+  "10.1038/s41586-026-11286-w": "2026-12-02",
+  "10.1038/s41586-026-11329-2": "2026-12-02",
+  "10.1038/s41586-026-11357-y": "2026-12-02",
+  "10.1038/s41586-026-11340-7": "2026-12-02",
+  "10.1038/s41586-026-11500-9": "2026-12-03",
+  "10.1038/s41586-026-11502-7": "2026-12-07",
+  "10.1038/s41586-026-11504-5": "2026-12-07",
+  "10.1038/s41586-026-11516-1": "2026-12-08",
+  "10.1038/s41586-026-11510-7": "2026-12-08",
+  "10.1038/s41586-026-11364-z": "2026-12-09",
+  "10.1038/s41586-026-11383-w": "2026-12-09",
+  "10.1038/s41586-026-11404-8": "2026-12-09",
+  "10.1038/s41586-026-11131-0": "2026-12-09",
+  "10.1038/s41586-026-11362-1": "2026-12-09",
+  "10.1038/s41586-026-11419-1": "2026-12-09",
+  "10.1038/s41586-026-11296-8": "2026-12-09",
+  "10.1038/s41586-026-11402-w": "2026-12-09",
+  "10.1038/s41586-026-11407-5": "2026-12-09",
+  "10.1038/s41586-026-11414-6": "2026-12-09",
+  "10.1038/s41586-026-11386-7": "2026-12-09",
+  "10.1038/s41586-026-11400-y": "2026-12-09",
+  "10.1038/s41586-026-11389-4": "2026-12-09",
+  "10.1038/s41586-026-11344-3": "2026-12-09",
+  "10.1038/s41586-026-11377-8": "2026-12-09",
+  "10.1038/s41586-026-11412-8": "2026-12-09",
+  "10.1038/s41586-026-11384-9": "2026-12-09",
+  "10.1038/s41586-026-11408-4": "2026-12-09",
+  "10.1038/s41586-026-11415-5": "2026-12-09",
+  "10.1038/s41586-026-11387-6": "2026-12-09",
+  "10.1038/s41586-026-11441-3": "2026-12-09",
+  "10.1038/s41586-026-11130-1": "2026-12-09",
+  "10.1038/s41586-026-11361-2": "2026-12-09",
+  "10.1038/s41586-026-11307-8": "2026-12-09",
+  "10.1038/s41586-026-11444-0": "2026-12-09",
+  "10.1038/s41586-026-11397-4": "2026-12-09",
+  "10.1038/s41586-026-11385-8": "2026-12-09"
+ },
+ "usage": {
+  "appels": 1,
+  "entree": 10151,
+  "sortie": 1800,
+  "par_ia": {
+   "claude": 1
+  }
+ }
+}

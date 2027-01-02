@@ -1,0 +1,214 @@
+{
+ "maj": "2027-01-02T00:48Z",
+ "source": "Nature — https://www.nature.com/nature/articles?type=article",
+ "themes": [
+  {
+   "id": "climat",
+   "nom": "Climat"
+  }
+ ],
+ "articles": [
+  {
+   "doi": "10.1038/s41586-026-11446-y",
+   "url": "https://www.nature.com/articles/s41586-026-11446-y",
+   "titre_en": "Projected AMOC weakening linked to numerical rather than physical mixing",
+   "date": "2026-12-16",
+   "auteurs": [
+    "Dmitry Sidorenko",
+    "Sebastian Beyer",
+    "Suvarchal K. Cheedela",
+    "Jiao Chen",
+    "Rohit Ghosh",
+    "Helge F. Goessling",
+    "Thomas Jung",
+    "Aleksei Koldunov",
+    "Nikolay Koldunov",
+    "Xinyue Li",
+    "Martin Losch",
+    "Svetlana N. Loza",
+    "Vasco Müller",
+    "Thomas Rackow",
+    "Patrick Scholz",
+    "Dmitry V. Sein",
+    "Vera Sidorenko",
+    "Jan Streffing",
+    "Qiang Wang",
+    "Sergey Danilov"
+   ],
+   "resume_nature": "Simulations show that most of the projected weakening of the Atlantic Meridional Overturning Circulation is associated with numerical mixing rather than physical mixing, suggesting that numerical mixing is a critical source of uncertainty.",
+   "vignette": "https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11446-y/MediaObjects/41586_2026_11446_Fig1_HTML.png",
+   "themes": [
+    "climat"
+   ],
+   "acces": "libre",
+   "licence": "CC BY 4.0",
+   "sujets": [
+    "Climate and Earth system modelling",
+    "Physical oceanography"
+   ],
+   "resume_auteurs": "The future of the Atlantic Meridional Overturning Circulation (AMOC), one of the most important features of the global ocean circulation, remains unclear. Although climate models broadly agree that the AMOC will weaken under anthropogenic warming, they produce widely divergent projections of the magnitude of this decline. Here we show that, in eddy-permitting climate change simulations with the FESOM and MITgcm ocean models, 60% to 80% of the projected twenty-first-century AMOC weakening is associated with a reduction in numerical mixing, whereas the total physical contribution remains relatively stable. Sensitivity experiments spanning horizontal resolutions from 1° to 0.09°, different vertical resolutions, eddy diffusivity parameterizations and tracer advection schemes show that the numerical contribution can be reduced but not eliminated. Hybrid-coordinate ocean models, such as MOM6, are designed to reduce numerical mixing and may therefore exhibit a smaller numerical contribution to projected AMOC weakening, although this remains to be tested. Numerical mixing may implicitly compensate for unresolved physical processes, but in an uncontrolled manner. Our results suggest that numerical mixing is a critical source of uncertainty and intermodel spread in AMOC projections, particularly given the dominance of z -coordinate ocean models in current climate projections.",
+   "figure": {
+    "numero": 1,
+    "titre": "Fig. 1: How mixing shapes the AMOC.",
+    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11446-y/MediaObjects/41586_2026_11446_Fig1_HTML.png",
+    "img_grande": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11446-y/MediaObjects/41586_2026_11446_Fig1_HTML.png",
+    "lien": "https://www.nature.com/articles/s41586-026-11446-y/figures/1",
+    "credit": "Fig. 1 · Sidorenko et al., Nature (2026) · CC BY 4.0"
+   },
+   "fiche": false
+  },
+  {
+   "doi": "10.1038/s41586-026-11426-2",
+   "url": "https://www.nature.com/articles/s41586-026-11426-2",
+   "titre_en": "A shortcut in Atlantic overturning",
+   "date": "2026-12-16",
+   "auteurs": [
+    "Marie-José Messias",
+    "Herlé Mercier"
+   ],
+   "resume_nature": "Long-term tracer observations from the Brazil Basin Tracer Release Experiment show deep Antarctic waters rising more than 2,000 m through a mid-Atlantic fracture zone, revealing a shortcut in the Atlantic overturning circulation.",
+   "vignette": "https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11426-2/MediaObjects/41586_2026_11426_Fig1_HTML.png",
+   "themes": [
+    "climat"
+   ],
+   "acces": "libre",
+   "licence": "CC BY 4.0",
+   "sujets": [
+    "Physical oceanography"
+   ],
+   "resume_auteurs": "The abyssal cell of the ocean meridional overturning circulation (MOC) influences Earth’s climate over long timescales by controlling the gradual return of heat, carbon and nutrients from the deep ocean towards the surface. This upwelling is enabled by the lightening of dense bottom waters through diapycnal mixing enhanced along rough, sloping topography. Yet, observations connecting these localized mixing ‘hotspots’ and large-scale MOC pathways remain elusive. Here we show unprecedented long-term observational evidence linking abyssal water transformation to the MOC return flow, using the dispersion of a tracer released in 1996 in the Brazil Basin that tagged bottom water on the Mid-Atlantic Ridge (MAR) flank. The 22-year record consolidates the present model of abyssal upwelling—in which topographically organized mixing drives overturning within the Brazil Basin—but also led to the discovery of a substantial eastward shortcut along the Rio de Janeiro Fracture Zone (RJFZ). There, tracer-tagged waters rise 2,000 m from the abyss to the ridge crest, the largest vertical ascent yet observed for dense waters, and then enter the Angola Basin as a coherent, approximately 1,200-m-thick layer, buoyant enough to join the return flow towards the Southern Ocean. The basin-scale tracer spread, integrating downwelling and upwelling regions, benchmark diapycnal velocity to 4.6 ± 0.9 m per year and diffusion to 1.5 ± 0.3 × 10 −4 m 2 s −1. Our results provide new insight on fracture zone dynamics and large-scale visualization of net abyssal upwelling with bottom-to-mid-ocean connectivity.",
+   "figure": {
+    "numero": 1,
+    "titre": "Fig. 1: The 1996 BBTRE tracer release site and 2018 observations overlaid on the South Atlantic deep circulation and bathymetry.",
+    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11426-2/MediaObjects/41586_2026_11426_Fig1_HTML.png",
+    "img_grande": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11426-2/MediaObjects/41586_2026_11426_Fig1_HTML.png",
+    "lien": "https://www.nature.com/articles/s41586-026-11426-2/figures/1",
+    "credit": "Fig. 1 · Messias et al., Nature (2026) · CC BY 4.0"
+   },
+   "fiche": false
+  },
+  {
+   "doi": "10.1038/s41586-026-11361-2",
+   "url": "https://www.nature.com/articles/s41586-026-11361-2",
+   "titre_en": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+   "date": "2026-12-09",
+   "auteurs": [
+    "Eduardo Alastrué de Asenjo",
+    "Felix Schaumann"
+   ],
+   "resume_nature": "End-of-century Atlantic Meridional Overturning Circulation weakening is unlikely to cool most European regions below preindustrial temperatures, although Ireland and Britain could experience net cooling under medium weakening.",
+   "vignette": "https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11361-2/MediaObjects/41586_2026_11361_Fig1_HTML.png",
+   "themes": [
+    "climat"
+   ],
+   "acces": "libre",
+   "licence": "CC BY 4.0",
+   "sujets": [
+    "Climate-change impacts",
+    "Climate and Earth system modelling",
+    "Projection and prediction"
+   ],
+   "titre_fr": "L'affaiblissement de l'AMOC est peu probable pour refroidir de grandes parties de l'Europe dans un climat de réchauffement",
+   "en_une_phrase": "Il est peu probable que la plupart des régions européennes se refroidissent sous les températures préindustrielles, même si l'Irlande et la Grande-Bretagne pourraient connaître un refroidissement net sous l'affaiblissement moyen.",
+   "resume": "L'Atlantic Meridional Overturning Circulation (AMOC) régule le transport de chaleur de la Terre et devrait s'affaiblir dans un climat de réchauffement. Un impact largement discuté de l'affaiblissement de l'AMOC est le refroidissement européen. Cependant, les recherches existantes fournissent peu de données probantes sur l'effet combiné de la température du refroidissement induit par l'AMOC et du réchauffement climatique en Europe. Ici, nous montrons que l'affaiblissement de l'AMOC à la fin du siècle est peu susceptible de refroidir la plupart des régions européennes sous les températures préindustrielles. À l'aide de 72 nouvelles simulations de systèmes terrestres monomodèles avec hissage en eau douce aux côtés de différents forçages anthropiques, nous trouvons un effet remarquablement linéaire et indépendant des scénarios d'affaiblissement supplémentaire de l'AMOC sur les températures européennes. Cela nous permet de déduire l'ampleur de l'affaiblissement de l'AMOC à la fin du siècle qui refroidirait une région européenne donnée sous différents niveaux de réchauffement climatique. De grandes parties de l'Europe n'ont pu se refroidir qu'en dessous des températures préindustrielles dans des scénarios à faibles émissions et avec un affaiblissement élevé de l'AMOC, au-delà des grandeurs projetées par les modèles CMIP6 (modèle mixte de comparaison de la phase 6). Toutefois, l'Irlande et la Grande-Bretagne pourraient déjà faire face à un refroidissement net à un affaiblissement moyen de l'AMOC (35 à 50 %). Une extension multimodèles indique que les amplitudes de l'affaiblissement de l'AMOC conduisant au refroidissement net régional présentent un accord intermodèle plus fort que ne le suggèrent les différences de sensibilités de l'AMOC au refroidissement, ouvrant la voie à une discussion plus ciblée des impacts concrets d'un scénario donné d'affaiblissement de l'AMOC.",
+   "chiffres_cles": [],
+   "schema": [],
+   "modele": "Argos Translate (traduction automatique)",
+   "figure": {
+    "numero": 1,
+    "titre": "Fig. 1: AMOC and European temperature time series of freshwater hosing scenarios and regression results.",
+    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11361-2/MediaObjects/41586_2026_11361_Fig1_HTML.png",
+    "img_grande": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11361-2/MediaObjects/41586_2026_11361_Fig1_HTML.png",
+    "lien": "https://www.nature.com/articles/s41586-026-11361-2/figures/1",
+    "legende_fr": "AMOC et les séries chronologiques de températures européennes des scénarios de hissage en eau douce et des résultats de régression.",
+    "credit": "Fig. 1 · Alastrué de Asenjo et al., Nature (2026) · CC BY 4.0"
+   },
+   "fiche": true,
+   "mode": "traduction"
+  }
+ ],
+ "vus": {
+  "10.1038/s41586-026-11500-9": "2026-12-03",
+  "10.1038/s41586-026-11502-7": "2026-12-07",
+  "10.1038/s41586-026-11504-5": "2026-12-07",
+  "10.1038/s41586-026-11516-1": "2026-12-08",
+  "10.1038/s41586-026-11510-7": "2026-12-08",
+  "10.1038/s41586-026-11364-z": "2026-12-09",
+  "10.1038/s41586-026-11383-w": "2026-12-09",
+  "10.1038/s41586-026-11404-8": "2026-12-09",
+  "10.1038/s41586-026-11131-0": "2026-12-09",
+  "10.1038/s41586-026-11362-1": "2026-12-09",
+  "10.1038/s41586-026-11419-1": "2026-12-09",
+  "10.1038/s41586-026-11296-8": "2026-12-09",
+  "10.1038/s41586-026-11402-w": "2026-12-09",
+  "10.1038/s41586-026-11407-5": "2026-12-09",
+  "10.1038/s41586-026-11414-6": "2026-12-09",
+  "10.1038/s41586-026-11386-7": "2026-12-09",
+  "10.1038/s41586-026-11400-y": "2026-12-09",
+  "10.1038/s41586-026-11389-4": "2026-12-09",
+  "10.1038/s41586-026-11344-3": "2026-12-09",
+  "10.1038/s41586-026-11377-8": "2026-12-09",
+  "10.1038/s41586-026-11412-8": "2026-12-09",
+  "10.1038/s41586-026-11384-9": "2026-12-09",
+  "10.1038/s41586-026-11408-4": "2026-12-09",
+  "10.1038/s41586-026-11415-5": "2026-12-09",
+  "10.1038/s41586-026-11387-6": "2026-12-09",
+  "10.1038/s41586-026-11441-3": "2026-12-09",
+  "10.1038/s41586-026-11130-1": "2026-12-09",
+  "10.1038/s41586-026-11361-2": "2026-12-09",
+  "10.1038/s41586-026-11307-8": "2026-12-09",
+  "10.1038/s41586-026-11444-0": "2026-12-09",
+  "10.1038/s41586-026-11397-4": "2026-12-09",
+  "10.1038/s41586-026-11385-8": "2026-12-09",
+  "10.1038/s41586-026-11416-4": "2026-12-16",
+  "10.1038/s41586-026-11390-x": "2026-12-16",
+  "10.1038/s41586-026-11395-6": "2026-12-16",
+  "10.1038/s41586-026-11430-6": "2026-12-16",
+  "10.1038/s41586-026-11367-w": "2026-12-16",
+  "10.1038/s41586-026-11426-2": "2026-12-16",
+  "10.1038/s41586-026-11398-3": "2026-12-16",
+  "10.1038/s41586-026-11381-y": "2026-12-16",
+  "10.1038/s41586-026-11438-y": "2026-12-16",
+  "10.1038/s41586-026-11440-4": "2026-12-16",
+  "10.1038/s41586-026-11405-7": "2026-12-16",
+  "10.1038/s41586-026-11424-4": "2026-12-16",
+  "10.1038/s41586-026-11443-1": "2026-12-16",
+  "10.1038/s41586-026-11372-z": "2026-12-16",
+  "10.1038/s41586-026-11349-y": "2026-12-16",
+  "10.1038/s41586-026-11450-2": "2026-12-16",
+  "10.1038/s41586-026-11434-2": "2026-12-16",
+  "10.1038/s41586-026-11382-x": "2026-12-16",
+  "10.1038/s41586-026-11422-6": "2026-12-16",
+  "10.1038/s41586-026-11394-7": "2026-12-16",
+  "10.1038/s41586-026-11418-2": "2026-12-16",
+  "10.1038/s41586-026-11446-y": "2026-12-16",
+  "10.1038/s41586-026-11425-3": "2026-12-16",
+  "10.1038/s41586-026-11373-y": "2026-12-16",
+  "10.1038/s41586-026-11413-7": "2026-12-16",
+  "10.1038/s41586-026-11314-9": "2026-12-16",
+  "10.1038/s41586-026-11432-4": "2026-12-16",
+  "10.1038/s41586-026-11371-0": "2026-12-16",
+  "10.1038/s41586-026-11437-z": "2026-12-16",
+  "10.1038/s41586-026-11536-x": "2026-12-17",
+  "10.1038/s41586-026-11569-2": "2026-12-23",
+  "10.1038/s41586-026-11564-7": "2026-12-23",
+  "10.1038/s41586-026-11435-1": "2026-12-23",
+  "10.1038/s41586-026-11487-3": "2026-12-23",
+  "10.1038/s41586-026-11442-2": "2026-12-23",
+  "10.1038/s41586-026-11327-4": "2026-12-23",
+  "10.1038/s41586-026-11469-5": "2026-12-23",
+  "10.1038/s41586-026-11457-9": "2026-12-23",
+  "10.1038/s41586-026-11429-z": "2026-12-23",
+  "10.1038/s41586-026-11460-0": "2026-12-23",
+  "10.1038/s41586-026-11481-9": "2026-12-23",
+  "10.1038/s41586-026-11451-1": "2026-12-23",
+  "10.1038/s41586-026-11420-8": "2026-12-23",
+  "10.1038/s41586-026-11456-w": "2026-12-23"
+ },
+ "usage": {
+  "appels": 0,
+  "entree": 0,
+  "sortie": 0,
+  "par_ia": {}
+ }
+}
